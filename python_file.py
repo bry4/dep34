@@ -1,2 +1,2 @@
-print("Buenos días Mundo")
+print("Adios Mundo")
 print("Primer programa")
